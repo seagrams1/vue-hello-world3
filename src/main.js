@@ -1,5 +1,5 @@
-## Vue.js Hello World Demo
+import { createApp } from 'vue'
+import App from './App.vue'
+import './style.css'
 
-```bash
-npm run dev
-```
+createApp(App).mount('#app')
